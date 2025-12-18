@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function processConfirm(a) {
+        let reult = "";
+        if (a) {
+            reult = "Excellent. We'll play a nice game of chess."
+        } else {
+            reult = "Maybe later then."
+        }
+        return reult;
+    }
+    let confirmAnswer = confirm("Shall we play a game?");
+    let theAnswer = processConfirm(confirmAnswer);
+    alert(theAnswer)
+</script>
+
+</body>
+</html>
